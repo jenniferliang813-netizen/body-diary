@@ -1,0 +1,4 @@
+# 規劃/交班文件只留本機,不公開(public repo 只放 app 本體)
+*.md
+使用說明.txt
+chart.umd.min.js
