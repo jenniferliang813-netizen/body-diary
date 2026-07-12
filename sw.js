@@ -1,6 +1,6 @@
 /* 身體日記 Body Diary — Service Worker (v5) */
-const CACHE_VERSION = 'body-diary-v5-1';
-const RUNTIME_CACHE = 'body-diary-runtime-v5-1';
+const CACHE_VERSION = 'body-diary-v5-2';
+const RUNTIME_CACHE = 'body-diary-runtime-v5-2';
 
 const PRECACHE_URLS = [
   './',
